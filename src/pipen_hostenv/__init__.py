@@ -9,7 +9,7 @@ if TYPE_CHECKING:
     from pipen import Pipen
     from pipen.job import Job
 
-__version__ = "0.0.1"
+__version__ = "0.0.2"
 
 
 class PipenHostEnv:
